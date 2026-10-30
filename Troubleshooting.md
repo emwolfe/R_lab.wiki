@@ -1,4 +1,4 @@
-Troubleshooting common errors:
+Common errors:
 
 |Error|Meaning|Solution|
 |:----|:-------------|:--------------------------------------|
